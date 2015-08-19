@@ -40,3 +40,5 @@ use the `aws` client to synch a local directory full of files to your remote buc
 ```bash
 aws s3 sync "C:/Sermons/" s3://bucket/ --recursive --exclude "*" --include "*.mp3"
 ```
+
+See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
