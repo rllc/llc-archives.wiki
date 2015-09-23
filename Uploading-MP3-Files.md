@@ -37,6 +37,7 @@ Rockford has the following directory structure:
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
 
+### Example sync command
 ```bash
 aws s3 sync "C:/Sermons/" s3://bucket/ --recursive --exclude "*" --include "*.mp3"
 ```
