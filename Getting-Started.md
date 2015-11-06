@@ -42,6 +42,41 @@ Rockford has the following directory structure:
 
 ### :warning: TODO : Document desired MP3 metadata field usage
 
+# MP3 Metadata scanning
+
+The archived sermons project relies entirely on files being in MP3 format, and metadata being in a certain format.
+This is the format Rockford has used, and is the expected format:
+
+mp3 tag field | parsed as
+------------------|----------------
+title | date + time
+album | bible text
+artist | minister
+
+Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
+
+### Examples
+
+title | album | artist
+------|-------|-------
+04/05/2015 | Mark 16:1-7 | Joe Lehtola
+05/24/2015 6:30 PM | Luke 2:1-14 | Rocky Sorvala
+4/2/2015 7:00 PM | | Jim Jurmu
+
+If a date is unable to be parsed metadata, an attempt is made to parse the date from the filename. Rockford uses the filename convention of : 
+
+#### YYYYMMdd_(First Initial)(Last Name).mp3
+
+### Examples
+
+* 20150517_RNevala.mp3
+* 20150503_RWaaraniemi.mp3
+* 20150320_MLohi.mp3
+
+If a minister name is unable to be found in the metadata, an attempt is made to extract the last name from the filename and execute a lookup in the minister database to see if a match can be found.
+
+Ultimately, *it is important to review mp3 files before uploading them to ensure accurate date*.
+
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
 
@@ -60,5 +95,4 @@ See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/
 # Linking to the archived sermons webpage
 
 ### :warning: TODO : document how to link to archived sermons webpage
-
 
