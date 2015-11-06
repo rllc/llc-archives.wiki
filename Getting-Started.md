@@ -40,8 +40,6 @@ Rockford has the following directory structure:
 
 ### :warning: TODO : Explain directory structure more fully, and how the sync process works
 
-### :warning: TODO : Document desired MP3 metadata field usage
-
 # MP3 Metadata scanning
 
 The archived sermons project relies entirely on files being in MP3 format, and metadata being in a certain format.
