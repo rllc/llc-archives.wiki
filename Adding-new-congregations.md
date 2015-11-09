@@ -9,6 +9,8 @@ The following script will generate:
 * a read-only user account
 * a read-write user account
 
+(This script is managed in git at : https://github.com/rllc/llc-scripts/blob/master/generateAccount.sh)
+
 ```bash
 #!/bin/bash
 if [ $# -eq 0 ]; then
