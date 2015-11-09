@@ -2,37 +2,57 @@
 
 An AWS user account that has been added to the `admins` user group
 
-# Commands
+# Account creation script
+The following script will generate:
+* a current archives bucket
+* an old archives bucket
+* a read-only user account
+* a read-write user account
 
-Run the following commands to:
-
-#### Generate a new user group
 ```bash
-aws iam create-group --group-name <group-name>
-```
+#!/bin/bash
+if [ $# -eq 0 ]; then
+  echo 'specify congregation name'
+  exit
 
-#### Generate a new user
-```bash
-aws iam create-user --user-name <username>
-```
+fi
 
-#### Add new user to user group
-```bash
-aws iam add-user-to-group --user-name <username> --group-name <group-name>
-```
+name=$1
+bucket="$name"-archives
 
-#### Create a new S3 bucket
-```bash
-aws s3 mb s3://bucket-name
-```
+# TODO : determine if account already exists, delete and recreate?
 
-#### Add S3 Access policy
-```bash
-aws s3api put-bucket-policy --bucket "$bucket" --policy '{"Version":"2012-10-17","Statement":[{"Sid":"AddPerm","Effect":"Allow","Principal":"*","Action":"s3:GetObject","Resource":"arn:aws:s3:::bucket-name/**"}]}'
-```
+readWritePolicy="{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"s3ReadWritePolicy\",\"Effect\":\"Allow\",\"Action\":[\"s3:DeleteObject\",\"s3:GetObject\",\"s3:ListAllMyBuckets\",\"s3:ListBucket\",\"s3:PutObject\",\"s3:ListBucketMultipartUploads\",\"s3:ListMultipartUploadParts\",\"s3:AbortMultipartUpload\"],\"Resource\":[\"arn:aws:s3:::$name-archives\",\"arn:aws:s3:::$name-archives/*\",\"arn:aws:s3:::$name-archives-old\",\"arn:aws:s3:::$name-archives-old/*\"]}]}"
+readOnlyPolicy="{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"s3ReadOnlyPolicy\",\"Effect\":\"Allow\",\"Action\":[\"s3:GetBucketLocation\",\"s3:GetObject\",\"s3:GetObjectVersion\",\"s3:ListAllMyBuckets\",\"s3:ListBucket\",\"s3:ListBucketMultipartUploads\",\"s3:ListBucketVersions\",\"s3:ListMultipartUploadParts\"],\"Resource\":[\"arn:aws:s3:::$name-archives\",\"arn:aws:s3:::$name-archives/*\",\"arn:aws:s3:::$name-archives-old\",\"arn:aws:s3:::$name-archives-old/*\"]}]}"
 
-#### Add inline policy to user group
-```bash
-aws iam put-group-policy --group-name <group-name> --cli-input-json '{"Version":"2012-10-17","Statement":[{"Sid":"Stmt1447023573000","Effect":"Allow","Action":["s3:DeleteObject","s3:GetObject","s3:ListAllMyBuckets","s3:ListBucket","s3:PutObject"],"Resource":["arn:aws:s3:::<bucket-name>/*"]}]}' --policy-name <policy-name>
-```
+generateBucket() {
+  bucketname="$1"
 
+  echo "***************************"
+  echo "> Generating s3 bucket $bucketname"
+  echo "***************************"
+
+  aws s3 mb s3://"$bucketname"
+  aws s3api put-bucket-policy --bucket "$bucketname" --policy "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"AnonymousReadAccess\",\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":\"s3:GetObject\",\"Resource\":\"arn:aws:s3:::$bucketname/**\"}]}"
+
+}
+
+generateUser() {
+  username="$1"
+  policyName="$2"
+  policyDocument="$3"
+
+  echo "***************************"
+  echo "> Generating user $username"
+  echo "***************************"
+  aws iam create-user --user-name "$username"
+  aws iam put-user-policy --user-name "$username" --policy-name "$policyName-$username" --policy-document "$policyDocument"
+  aws iam create-access-key --user-name "$username"
+
+}
+
+generateBucket "$name"-archives
+generateBucket "$name"-archives-old
+generateUser "$name-read-write" "s3ReadWritePolicy" "$readWritePolicy"
+generateUser "$name-read-only" "s3ReadOnlyPolicy" "$readOnlyPolicy"
+```
