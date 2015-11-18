@@ -83,7 +83,7 @@ use the `aws` client to synch a local directory full of files to your remote buc
 aws s3 sync "C:/Sermons/" s3://bucket/ --recursive --exclude "*" --include "*.mp3"
 ```
 
-:warning: :exclamation: **Note** : this is a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
+:warning: :exclamation: **Note** : this is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
 
 See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
 
