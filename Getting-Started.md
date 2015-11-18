@@ -80,7 +80,7 @@ use the `aws` client to synch a local directory full of files to your remote buc
 
 ### Example sync command
 ```bash
-aws s3 sync "C:/Sermons/" s3://bucket/ --recursive --exclude "*" --include "*.mp3"
+aws s3 sync "C:/Sermons/" s3://bucket/ --exclude "*" --include "*.mp3"
 ```
 
 :warning: :exclamation: **Note** : this is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
