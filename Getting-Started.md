@@ -74,7 +74,7 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 
 If a minister name is unable to be found in the metadata, an attempt is made to extract the last name from the filename and execute a lookup in the minister database to see if a match can be found.
 
-Ultimately, *it is important to review mp3 files before uploading them to ensure accurate date*.
+Ultimately, *it is important to review mp3 files before uploading them to ensure accurate data*.
 
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
