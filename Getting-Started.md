@@ -12,7 +12,7 @@ This client will be used synchronize the files from the local sermon storage to 
 # Configuring the client
 Once the client is installed bring up a command window (cmd) application in Windows:
 
-![Bring up a command window.](https://en.wikipedia.org/wiki/CMD)
+![Bring up a command window.](https://github.com/rllc/llc-archives/blob/master/help/2.png)
 
 and execute the following commands:
 ```bash
@@ -34,7 +34,6 @@ The AWS access key will sent to the email used to setup the account, in an encry
 You are free to store your files in whatever directory structure you wish. The amazon S3 client has a synchronization tool that will examine a local directory and sync it with a remote amazon S3 bucket.
 
 Rockford has the following directory structure:
-
 ```
 / Sermons
     |----2015
@@ -44,9 +43,10 @@ Rockford has the following directory structure:
     |----2014
            |---- 20140103_FLast.mp3
 ```
-In the example above the 
+In Rockford case the amazon S3 client is command to start at the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all the files with the Amazon S3 storage.
 
 ### :warning: TODO : Explain directory structure more fully, and how the sync process works
+### :warning: TODO : Only the current year and previous year should be archived.  In this example in 2016 a new folder would be created and 2014 would be moved to an 'archived' folder.  A separate bucket and synchronization command will be used to archive prior years.
 
 # MP3 Metadata scanning
 
@@ -55,7 +55,7 @@ This is the format Rockford has used, and is the expected format:
 
 mp3 tag field | parsed as
 ------|----------------
-Trace Title | date + time
+Track Title | date + time
 Album Title | Bible text
 Artist Name | Minister
 comment | event
@@ -64,7 +64,7 @@ Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this f
 
 ### Examples
 
-title | album | artist | comment
+Track Title | Album Title| Artist Name| Comment
 ------|-------|--------|-------
 04/05/2015 | Mark 16:1-7 | Joe Lehtola |
 05/24/2015 6:30 PM | Luke 2:1-14 | Rocky Sorvala |
@@ -84,6 +84,14 @@ If a minister name is unable to be found in the metadata, an attempt is made to 
 
 Ultimately, *it is important to review mp3 files before uploading them to ensure accurate data*.
 
+In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
+![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
+
+Enter the following information on the Details tab of the MP3 properties:
+![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
+*NOTE* windows doesn't follow the ID3 format for MP3 files so 'Track Title' is  'Title', 'Album Title'  is 'Album', 'Artist Name' is 'Contributing artist' in this example
+
+
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
 
@@ -91,6 +99,9 @@ use the `aws` client to synch a local directory full of files to your remote buc
 ```bash
 aws s3 sync "C:/Sermons/" s3://congregation_name-archives/ --exclude "*" --include "*.mp3"
 ```
+
+The figure below shows an example, this will sync all the MP3 files in the test folder and it's sub-folder to Amazon S3 storage.
+![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
 
 :warning: :exclamation: **Note** : this is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
 
