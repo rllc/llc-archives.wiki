@@ -1,10 +1,11 @@
 # Requesting a key
-Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4r2DNQbBwP4DhezVQgUPLY/viewform?usp=send_form) to request an amazon s3 bucket to be created on your behalf.
+Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4r2DNQbBwP4DhezVQgUPLY/viewform?usp=send_form) to request an Amazon s3 bucket to be created on your behalf.
 
 # Downloading the amazon client
-Download and install the amazon command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
+Download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
 
-### :warning: TODO : explain briefly what this client does
+This client will be used synchronize the files from the local sermon storage to the Amazon S3 storage.
+### :warning: TODO : explain briefly what this client does -- Is above sufficient?
 
 # Configuring the client
 Once the client is installed, run 
@@ -20,7 +21,7 @@ AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 Default region name [None]: us-west-2
 Default output format [None]: json
 ```
-
+The AWS access key will sent via to the email address used to request the account in an encrypted zip file.  The password will be given over teh p
 ### :warning: TODO : Where does the user get the AWS access key and AWS secret access key?
 
 # Directory Structure
@@ -46,10 +47,10 @@ The archived sermons project relies entirely on files being in MP3 format, and m
 This is the format Rockford has used, and is the expected format:
 
 mp3 tag field | parsed as
-------------------|----------------
-title | date + time
-album | bible text
-artist | minister
+------|----------------
+Trace Title | date + time
+Album Title | Bible text
+Artist Name | Minister
 comment | event
 
 Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
