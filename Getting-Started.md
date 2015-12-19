@@ -4,14 +4,21 @@ Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4
 # Downloading the amazon client
 Download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
 
+![Amazon Client Interface](https://aws.amazon.com/cli/)
+
 This client will be used synchronize the files from the local sermon storage to the Amazon S3 storage.
 ### :warning: TODO : explain briefly what this client does -- Is above sufficient?
 
 # Configuring the client
-Once the client is installed, run 
+Once the client is installed bring up a command window (cmd) application in Windows:
+
+![Bring up a command window.](https://en.wikipedia.org/wiki/CMD)
+
+and execute the following commands:
 ```bash
 aws configure
 ```
+
 
 enter your access key id and secret access key
 ```bash
@@ -21,7 +28,7 @@ AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 Default region name [None]: us-west-2
 Default output format [None]: json
 ```
-The AWS access key will sent via to the email address used to request the account in an encrypted zip file.  The password will be given over teh p
+The AWS access key will sent to the email used to setup the account, in an encrypted zip file.  The password will be given over the phone.
 ### :warning: TODO : Where does the user get the AWS access key and AWS secret access key?
 
 # Directory Structure
