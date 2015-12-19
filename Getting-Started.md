@@ -19,7 +19,6 @@ and execute the following commands:
 aws configure
 ```
 
-
 enter your access key id and secret access key
 ```bash
 $ aws configure
@@ -45,6 +44,7 @@ Rockford has the following directory structure:
     |----2014
            |---- 20140103_FLast.mp3
 ```
+In the example above the 
 
 ### :warning: TODO : Explain directory structure more fully, and how the sync process works
 
