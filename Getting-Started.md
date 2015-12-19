@@ -4,7 +4,7 @@ Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4
 # Downloading the amazon client
 Download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
 
-![Amazon Client Interface](https://aws.amazon.com/cli/)
+![Amazon Client Interface](https://github.com/rllc/llc-archives/blob/master/help/1.png)
 
 This client will be used synchronize the files from the local sermon storage to the Amazon S3 storage.
 ### :warning: TODO : explain briefly what this client does -- Is above sufficient?
