@@ -43,10 +43,11 @@ Rockford has the following directory structure:
     |----2014
            |---- 20140103_FLast.mp3
 ```
-In Rockfords case the amazon S3 synchronize will start with the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all MPS3 files with the Amazon S3 storage for Rockford.
+In Rockford's case the amazon S3 synchronize will start with the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all MPS3 files with the Amazon S3 storage for Rockford.
+
+Only the current year and previous year should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2014 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
 ### :warning: TODO : Explain directory structure more fully, and how the sync process works
-### :warning: TODO : Only the current year and previous year should be archived.  In this example in 2016 a new folder would be created and 2014 would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
 # MP3 Metadata scanning
 
@@ -88,9 +89,9 @@ In the example below the Windows properties of the MP3 was used to update the MP
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
 
 Enter the following information on the Details tab of the MP3 properties:
-![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
-*NOTE* windows doesn't follow the ID3 format for MP3 files so 'Track Title' is  'Title', 'Album Title'  is 'Album', 'Artist Name' is 'Contributing artist' in this example
+![Edit MP3 properties.](https://github.com/rllc/llc-archives/blob/master/help/4.png)
 
+*NOTE* windows doesn't follow the ID3 format for MP3 files so 'Track Title' is  'Title', 'Album Title'  is 'Album', 'Artist Name' is 'Contributing artist' in this example
 
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
@@ -100,7 +101,7 @@ use the `aws` client to synch a local directory full of files to your remote buc
 aws s3 sync "C:/Sermons/" s3://congregation_name-archives/ --exclude "*" --include "*.mp3"
 ```
 
-The figure below shows an example, this will sync all the MP3 files in the test folder and it's sub-folder to Amazon S3 storage.
+The figure below shows an example, this will sync all the MP3 files in the 'TEST' folder and it's sub-folder to Amazon S3 storage.
 ![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
 
 :warning: :exclamation: **Note** : this is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
