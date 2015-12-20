@@ -43,10 +43,10 @@ Rockford has the following directory structure:
     |----2014
            |---- 20140103_FLast.mp3
 ```
-In Rockford case the amazon S3 client is command to start at the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all the files with the Amazon S3 storage.
+In Rockfords case the amazon S3 synchronize will start with the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all MPS3 files with the Amazon S3 storage for Rockford.
 
 ### :warning: TODO : Explain directory structure more fully, and how the sync process works
-### :warning: TODO : Only the current year and previous year should be archived.  In this example in 2016 a new folder would be created and 2014 would be moved to an 'archived' folder.  A separate bucket and synchronization command will be used to archive prior years.
+### :warning: TODO : Only the current year and previous year should be archived.  In this example in 2016 a new folder would be created and 2014 would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
 # MP3 Metadata scanning
 
@@ -112,4 +112,7 @@ See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/
 
 # Linking to the archived sermons webpage
 
-### :warning: TODO : document how to link to archived sermons webpage
+The archived sermons can then be accessed at the following URL:
+https://llc-archives.herokuapp.com/#/congregations
+
+A link to this site will need to be added to the congregations homepage.
