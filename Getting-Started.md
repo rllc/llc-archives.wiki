@@ -108,7 +108,7 @@ The figure below shows an example, this will sync all the MP3 files in the 'TEST
 
 See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
 
-### :warning: TODO : Add instructions for windows scheduled tasks (see https://github.com/rllc/llc-archives/issues/20)
+Instructions on adding scheduled tasks for Windows are available<a href="https://github.com/rllc/llc-archives/blob/master/help/Schedule_Task_For_Windows.pdf" target="_blank">here</a>.
 ### :warning: TODO : Add instructions for linux scheduled tasks (see https://github.com/rllc/llc-archives/issues/20)
 
 # Linking to the archived sermons webpage
