@@ -59,7 +59,7 @@ mp3 tag field | parsed as
 ------|----------------
 Track Title | date + time
 Album Title | Bible text
-Artist Name | Minister (Last Name, First Name)
+Artist Name | Minister (FirstName LastName)
 comment | event
 
 Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
@@ -68,9 +68,9 @@ Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this f
 
 Track Title | Album Title| Artist Name| Comment
 ------|-------|--------|-------
-04/05/2015 | Mark 16:1-7 | Lehtola, Joe |
-05/24/2015 6:30 PM | Luke 2:1-14 | Sorvala, Rocky |
-4/2/2015 7:00 PM | | Jurmu, Jim | St. John's Service
+04/05/2015 | Mark 16:1-7 | Joe Lehtola |
+05/24/2015 6:30 PM | Luke 2:1-14 | Rocky Sorvala |
+4/2/2015 7:00 PM | | Jim Jurmu | St. John's Service
 
 If a date is unable to be parsed metadata, an attempt is made to parse the date from the filename. Rockford uses the filename convention of : 
 
