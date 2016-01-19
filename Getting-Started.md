@@ -1,8 +1,10 @@
 # Requesting a key
 Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4r2DNQbBwP4DhezVQgUPLY/viewform?usp=send_form) to request an Amazon S3 bucket to be created on your behalf.
 
+The Amazon Web Service (AWS) access keys for the Amazon S3 bucket will sent to the email used to setup the account in an encrypted zip file.  The password will be given over the phone.
+
 # Downloading the amazon client
-After the keys for the Amazon S3 bucket have been provided, download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
+After the keys for the AWS access keys have been provided, download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
 
 ![Amazon Client Interface](https://github.com/rllc/llc-archives/blob/master/help/1.png)
 
@@ -27,7 +29,6 @@ AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 Default region name [None]: us-west-2
 Default output format [None]: json
 ```
-The AWS access key will sent to the email used to setup the account, in an encrypted zip file.  The password will be given over the phone.
 ### :warning: TODO : Where does the user get the AWS access key and AWS secret access key?
 
 # Directory Structure
