@@ -6,7 +6,7 @@ Download and install the Amazon Web Service (AWS) command line client per the in
 
 ![Amazon Client Interface](https://github.com/rllc/llc-archives/blob/master/help/1.png)
 
-This client will be used synchronize the files from the local sermon storage to the Amazon S3 storage.
+This client will be used to synchronize the files from the local computer to the Amazon S3 storage.
 ### :warning: TODO : explain briefly what this client does -- Is above sufficient?
 
 # Configuring the client
@@ -67,9 +67,9 @@ Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this f
 
 Track Title | Album Title| Artist Name| Comment
 ------|-------|--------|-------
-04/05/2015 | Mark 16:1-7 | Joe Lehtola |
-05/24/2015 6:30 PM | Luke 2:1-14 | Rocky Sorvala |
-4/2/2015 7:00 PM | | Jim Jurmu | St. John's Service
+04/05/2015 | Mark 16:1-7 | Lehtola, Joe |
+05/24/2015 6:30 PM | Luke 2:1-14 | Sorvala, Rocky |
+4/2/2015 7:00 PM | | Jurmu, Jim | St. John's Service
 
 If a date is unable to be parsed metadata, an attempt is made to parse the date from the filename. Rockford uses the filename convention of : 
 
@@ -81,9 +81,9 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 * 20150503_RWaaraniemi.mp3
 * 20150320_MLohi.mp3
 
-If a minister name is unable to be found in the metadata, an attempt is made to extract the last name from the filename and execute a lookup in the minister database to see if a match can be found.
+If a minister name is not found in the mp3 file metadata, an attempt is made to extract the last name from the filename and execute a lookup in the minister database to see if a match can be found.
 
-Ultimately, *it is important to review mp3 files before uploading them to ensure accurate data*.
+Ultimately, *it is important to review mp3 file metadata before uploading them to ensure accurate data*.
 
 In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
