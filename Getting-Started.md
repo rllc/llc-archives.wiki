@@ -1,8 +1,8 @@
 # Requesting a key
-Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4r2DNQbBwP4DhezVQgUPLY/viewform?usp=send_form) to request an Amazon s3 bucket to be created on your behalf.
+Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4r2DNQbBwP4DhezVQgUPLY/viewform?usp=send_form) to request an Amazon S3 bucket to be created on your behalf.
 
 # Downloading the amazon client
-After the keys have been provided, download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
+After the keys for the Amazon S3 bucket have been provided, download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
 
 ![Amazon Client Interface](https://github.com/rllc/llc-archives/blob/master/help/1.png)
 
