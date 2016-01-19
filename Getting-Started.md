@@ -58,7 +58,7 @@ mp3 tag field | parsed as
 ------|----------------
 Track Title | date + time
 Album Title | Bible text
-Artist Name | Minister
+Artist Name | Minister (Last Name, First Name)
 comment | event
 
 Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
