@@ -9,7 +9,6 @@ After the keys for the AWS access keys have been provided, download and install 
 ![Amazon Client Interface](https://github.com/rllc/llc-archives/blob/master/help/1.png)
 
 This client will be used to synchronize the files from the local computer to the Amazon S3 storage.
-### :warning: TODO : explain briefly what this client does -- Is above sufficient?
 
 # Configuring the client
 Once the client is installed bring up a command window (cmd) application in Windows:
@@ -21,15 +20,14 @@ and execute the following commands:
 aws configure
 ```
 
-enter your access key id and secret access key
+enter your access key id and secret access key you received via the previous instructions
 ```bash
 $ aws configure
 AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
 AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-Default region name [None]: us-west-2
+Default region name [None]: 
 Default output format [None]: json
 ```
-### :warning: TODO : Where does the user get the AWS access key and AWS secret access key?
 
 # Directory Structure
 You are free to store your files in whatever directory structure you wish. The amazon S3 client has a synchronization tool that will examine a local directory and sync it with a remote amazon S3 bucket.
@@ -48,7 +46,6 @@ In Rockford's case the amazon S3 synchronize will start with the 'Sermons' folde
 
 Only the current year and previous year should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2014 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
-### :warning: TODO : Explain directory structure more fully, and how the sync process works
 
 # MP3 Metadata scanning
 
