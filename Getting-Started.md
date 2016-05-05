@@ -1,10 +1,10 @@
 # Requesting a key
 Fill out the form [here](https://docs.google.com/forms/d/1xOk9luChBXqz_e6zU_dzX4r2DNQbBwP4DhezVQgUPLY/viewform?usp=send_form) to request an Amazon S3 bucket to be created on your behalf.
 
-The Amazon Web Service (AWS) access keys for the Amazon S3 bucket will sent to the email used to setup the account in an encrypted zip file.  The password will be given over the phone.
+The Amazon Web Service (AWS) access keys for the Amazon S3 bucket will sent to the email used to setup the account in an encrypted zip file.  Once the email has been received, save the attached zip file to your computer. The password to the zip file will be given over the phone via text message. 
 
 # Downloading the amazon client
-After the keys for the AWS access keys have been provided, download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>
+After the keys for the AWS access keys have been provided, download and install the Amazon Web Service (AWS) command line client per the instructions on the <a href="https://aws.amazon.com/cli/" target="_blank">download page</a>. You will see 2 choices, 64-bit or 32-bit. If you’re sure your machine has a 64-bit processor (most modern computers do) choose the 64-bit version. Otherwise choose the 32-bit version.
 
 ![Amazon Client Interface](https://github.com/rllc/llc-archives/blob/master/help/1.png)
 
@@ -12,15 +12,18 @@ This client will be used to synchronize the files from the local computer to the
 
 # Configuring the client
 Once the client is installed bring up a command window (cmd) application in Windows:
+Start -> type cmd or Start -> Run -> type cmd 
 
 ![Bring up a command window.](https://github.com/rllc/llc-archives/blob/master/help/2.png)
 
-and execute the following commands:
+and execute the following commands in the Command Prompt window:
 ```bash
 aws configure
 ```
 
-enter your access key id and secret access key you received via the previous instructions
+Open the encrypted zip file with the password provied. 
+Enter your access key ID and secret access key you received via the previous instructions into the command window. **Copy and paste the keys rather than typing them in.**
+
 ```bash
 $ aws configure
 AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
@@ -28,6 +31,9 @@ AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 Default region name [None]: 
 Default output format [None]: json
 ```
+
+(Default region name and Default output format can be ignored)
+The Amazon Web Service (AWS) command line client should now be ready for use.
 
 # Directory Structure
 You are free to store your files in whatever directory structure you wish. The amazon S3 client has a synchronization tool that will examine a local directory and sync it with a remote amazon S3 bucket.
@@ -44,7 +50,7 @@ Rockford has the following directory structure:
 ```
 In Rockford's case the amazon S3 synchronize will start with the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all MPS3 files with the Amazon S3 storage for Rockford.
 
-Only the current year and previous year should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2014 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
+Only the current year and two years prior should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2013 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
 
 # MP3 Metadata scanning
@@ -55,7 +61,7 @@ This is the format Rockford has used, and is the expected format:
 mp3 tag field | parsed as
 ------|----------------
 Track Title | date + time
-Album Title | Bible text
+Album Title | Bible text **(see Bible book abbreviation listing for correct format)**
 Artist Name | Minister (FirstName LastName)
 comment | event
 
@@ -79,9 +85,7 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 * 20150503_RWaaraniemi.mp3
 * 20150320_MLohi.mp3
 
-If a minister name is not found in the mp3 file metadata, an attempt is made to extract the last name from the filename and execute a lookup in the minister database to see if a match can be found.
-
-Ultimately, *it is important to review mp3 file metadata before uploading them to ensure accurate data*.
+# It is very important to review mp3 file metadata before uploading your sermon file to ensure accurate data.
 
 In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
