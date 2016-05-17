@@ -103,13 +103,13 @@ Enter the following information on the Details tab of the MP3 properties:
 An alternate to this is to download and install the MP3 tag windows applications located <a href="http://www.mp3tag.de/en/" target="_blank">here.</a>
 
 Here are the steps to use this tool.
-1. Right-Click on the MP3 file and click MP3tag
+* Right-Click on the MP3 file and click MP3tag
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4a.png)
-1. Click the Filename in the list.
+* Click the Filename in the list.
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4b.png)
-1. Enter the Date, Speaker and Text under the Title, Artist, Album, and Comment fields (see example below.)
+* Enter the Date, Speaker and Text under the Title, Artist, Album, and Comment fields (see example below.)
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4c.png)
-1. Right-click the file and click 'Save Tag'
+* Right-click the file and click 'Save Tag'
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4d.png)
 
 # Uploading Sermons
