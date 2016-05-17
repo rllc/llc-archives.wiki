@@ -133,6 +133,8 @@ The figure below shows an example, this will sync all the MP3 files in the 'TEST
 ![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
 
 :warning: :exclamation: **Note** : This is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
+Instructions on adding scheduled tasks for Windows are available<a href="https://github.com/rllc/llc-archives/blob/master/help/Schedule_Task_For_Windows.pdf" target="_blank">here</a>.
+### :warning: TODO : Add instructions for linux scheduled tasks (see https://github.com/rllc/llc-archives/issues/20)
 
 The sync command example shown above can also be copied into Notepad, modified for your own local folder structure, and saved as a batch file. Following is an example of Outlook’s batch file:
 
@@ -143,9 +145,6 @@ Save the file to your desktop or elsewhere and create a desktop shortcut:
 Thereafter each time you have sermon files to upload to the server, just run the Sync batch file.
 
 See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
-
-Instructions on adding scheduled tasks for Windows are available<a href="https://github.com/rllc/llc-archives/blob/master/help/Schedule_Task_For_Windows.pdf" target="_blank">here</a>.
-### :warning: TODO : Add instructions for linux scheduled tasks (see https://github.com/rllc/llc-archives/issues/20)
 
 # Linking to the archived sermons webpage
 
