@@ -106,12 +106,19 @@ An alternate to this is to download and install the MP3 tag windows applications
 
 Here are the steps to use this tool.
 * Right-Click on the MP3 file and click MP3tag
+
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4a.png)
+
 * Click the Filename in the list.
+
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4b.png)
+
 * Enter the Date, Speaker and Text under the Title, Artist, Album, and Comment fields (see example below.)
+
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4c.png)
+
 * Right-click the file and click 'Save Tag'
+
 ![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4d.png)
 
 # Uploading Sermons
