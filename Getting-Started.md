@@ -53,7 +53,7 @@ In Rockford's case the amazon S3 synchronize will start with the 'Sermons' folde
 Only the current year and two years prior should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2013 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
 
-# MP3 Metadata scanning
+# MP3 Metadata Scanning
 
 The archived sermons project relies entirely on files being in MP3 format, and metadata being in a certain format.
 This is the format Rockford has used, and is the expected format:
@@ -88,6 +88,8 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 * 20150320_MLohi.mp3
 
 :warning: :exclamation: **Note** **It is very important to review mp3 file metadata before uploading your sermon file to ensure accurate data.**
+
+# Edit MP3 File In Windows To Set Metadata
 
 In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
