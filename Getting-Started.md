@@ -89,7 +89,7 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 
 :warning: :exclamation: **Note** **It is very important to review mp3 file metadata before uploading your sermon file to ensure accurate data.**
 
-# Edit MP3 File In Windows To Set Metadata
+# Edit MP3 Metadata In Windows
 
 In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
