@@ -59,11 +59,13 @@ The archived sermons project relies entirely on files being in MP3 format, and m
 This is the format Rockford has used, and is the expected format:
 
 mp3 tag field | parsed as
-------|----------------
-Track Title | date + time
-Album Title | Bible text **(see Bible book abbreviation listing for correct format)**
-Artist Name | Minister (FirstName LastName)
-comment | event
+--------------|----------------
+Track Title   | date + time
+Album Title   | Bible Text **(see Bible book abbreviation listing for correct format <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>)**
+Artist Name   | Minister (FirstName LastName)
+Comment       | Event
+
+The suggested Bible Book Abbreviations are located <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>
 
 Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
 
@@ -87,13 +89,19 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 
 # It is very important to review mp3 file metadata before uploading your sermon file to ensure accurate data.
 
+The recommendation is to standardize and use the Bible abbreviations in the table below:
+
+
 In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
 
 Enter the following information on the Details tab of the MP3 properties:
 ![Edit MP3 properties.](https://github.com/rllc/llc-archives/blob/master/help/4.png)
 
-*NOTE* windows doesn't follow the ID3 format for MP3 files so 'Track Title' is  'Title', 'Album Title'  is 'Album', 'Artist Name' is 'Contributing artist' in this example
+*NOTE* windows doesn't follow the ID3 format for MP3 files so in this example:
+* **Track Title** is  **Title**
+* **Album Title**  is **Album**
+* **Artist Name** is **Contributing Artist**
 
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
@@ -107,6 +115,14 @@ The figure below shows an example, this will sync all the MP3 files in the 'TEST
 ![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
 
 :warning: :exclamation: **Note** : this is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
+
+The sync command example shown above can also be copied into Notepad, modified for your own local folder structure, and saved as a batch file. Following is an example of Outlook’s batch file:
+
+![Example AWS Sync Batch File.](https://github.com/rllc/llc-archives/blob/master/help/6.png)
+
+The file must be saved with a .bat filename extension as noted in the above image. 
+Save the file to your desktop or elsewhere and create a desktop shortcut: 
+Thereafter each time you have sermon files to upload to the server, just run the Sync batch file.
 
 See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
 
