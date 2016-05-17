@@ -98,7 +98,7 @@ In the example below the Windows properties of the MP3 was used to update the MP
 Enter the following information on the Details tab of the MP3 properties:
 ![Edit MP3 properties.](https://github.com/rllc/llc-archives/blob/master/help/4.png)
 
-*NOTE* windows doesn't follow the ID3 format for MP3 files so in this example:
+:warning: :exclamation: **Note** : Windows doesn't follow the ID3 format for MP3 files so in this example:
 * **Track Title** is  **Title**
 * **Album Title**  is **Album**
 * **Artist Name** is **Contributing Artist**
@@ -114,7 +114,7 @@ aws s3 sync "C:/Sermons/" s3://congregation_name-archives/ --exclude "*" --inclu
 The figure below shows an example, this will sync all the MP3 files in the 'TEST' folder and it's sub-folder to Amazon S3 storage.
 ![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
 
-:warning: :exclamation: **Note** : this is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
+:warning: :exclamation: **Note** : This is NOT a one time operation - you will need to run this command each time you have new files to upload. This can be automated by scheduling this task to be executed on a timer.
 
 The sync command example shown above can also be copied into Notepad, modified for your own local folder structure, and saved as a batch file. Following is an example of Outlook’s batch file:
 
