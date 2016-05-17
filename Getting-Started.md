@@ -87,10 +87,7 @@ If a date is unable to be parsed metadata, an attempt is made to parse the date 
 * 20150503_RWaaraniemi.mp3
 * 20150320_MLohi.mp3
 
-# It is very important to review mp3 file metadata before uploading your sermon file to ensure accurate data.
-
-The recommendation is to standardize and use the Bible abbreviations in the table below:
-
+:warning: :exclamation: **Note** **It is very important to review mp3 file metadata before uploading your sermon file to ensure accurate data.**
 
 In the example below the Windows properties of the MP3 was used to update the MP3 metadata.  To get to the MP3 properties right click on the MP3 file and select properties
 ![Right Click on MP3 to edit properties.](https://github.com/rllc/llc-archives/blob/master/help/3.png)
@@ -98,10 +95,22 @@ In the example below the Windows properties of the MP3 was used to update the MP
 Enter the following information on the Details tab of the MP3 properties:
 ![Edit MP3 properties.](https://github.com/rllc/llc-archives/blob/master/help/4.png)
 
-:warning: :exclamation: **Note** : Windows doesn't follow the ID3 format for MP3 files so in this example:
+:warning: :exclamation: **Note** Windows doesn't follow the ID3 format for MP3 files so in this example:
 * **Track Title** is  **Title**
 * **Album Title**  is **Album**
 * **Artist Name** is **Contributing Artist**
+
+An alternate to this is to download and install the MP3 tag windows applications located <a href="http://www.mp3tag.de/en/" target="_blank">here.</a>
+
+Here are the steps to use this tool.
+1. Right-Click on the MP3 file and click MP3tag
+![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4a.png)
+1. Click the Filename in the list.
+![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4b.png)
+1. Enter the Date, Speaker and Text under the Title, Artist, Album, and Comment fields (see example below.)
+![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4c.png)
+1. Right-click the file and click 'Save Tag'
+![Using MP3 Tag.](https://github.com/rllc/llc-archives/blob/master/help/4d.png)
 
 # Uploading Sermons
 use the `aws` client to synch a local directory full of files to your remote bucket on amazon.
