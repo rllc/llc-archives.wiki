@@ -144,15 +144,20 @@ Thereafter each time you have sermon files to upload to the server, just run the
 
 See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
 
-To get a list of all the files on the server:
-### Example sync command
+### List All Sermons On S3 Server
 ```bash
 aws s3 ls s3://congregation_name-archives/ --recursive
 
 aws s3 ls s3://glendale-archives --recursive
-2016-06-04 23:22:03   22011968 2016/20160522_PHuhta.mp3
-2016-06-05 12:58:00   15233191 2016/20160605_KWuollet.mp3
+  2016-06-04 23:22:03   22011968 2016/20160522_PHuhta.mp3
+  2016-06-05 12:58:00   15233191 2016/20160605_KWuollet.mp3
+```
+### Removing a file from the server
+```bash
+aws s3 rm s3://congregation_name-archives/folder/YYYYMMDD_FLname.mp3
 
+To remove the sermons shown above give it the full filename and the path.
+aws s3 rm s3://glendale-archives/2016/20160522_PHuhta.mp3
 ```
 
 # Linking to the archived sermons webpage
