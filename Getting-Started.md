@@ -152,13 +152,15 @@ aws s3 ls s3://glendale-archives --recursive
   2016-06-04 23:22:03   22011968 2016/20160522_PHuhta.mp3
   2016-06-05 12:58:00   15233191 2016/20160605_KWuollet.mp3
 ```
-### Removing a file from the server
+### Removing A Sermon From The S3 Server
 ```bash
 aws s3 rm s3://congregation_name-archives/folder/YYYYMMDD_FLname.mp3
-
-To remove the sermons shown above give it the full filename and the path.
+```
+You will need to give the rm command the full filename and the path. An example is shown below of deleting a single sermon.  This is one of the sermons which showed up from the 'ls' command above.
+```bash
 aws s3 rm s3://glendale-archives/2016/20160522_PHuhta.mp3
 ```
+
 
 # Linking to the archived sermons webpage
 
