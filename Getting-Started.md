@@ -35,6 +35,8 @@ Default output format [None]: json
 (Default region name and Default output format can be ignored)
 The Amazon Web Service (AWS) command line client should now be ready for use.
 
+If you get the following message, “ ‘aws’ is not recognized as an internal or external command, inoperable program or batch file.” Try closing the command window and opening it again.  If that does not work restart your computer and run the “aws configure” command again.
+
 # Directory Structure
 You are free to store your files in whatever directory structure you wish. The amazon S3 client has a synchronization tool that will examine a local directory and sync it with a remote amazon S3 bucket.
 
@@ -60,11 +62,11 @@ This is the format Rockford has used, and is the expected format:
 mp3 tag field | parsed as
 --------------|----------------
 Track Title   | date + time
-Album Title   | Bible Text **(see Bible book abbreviation listing for correct format <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>)**
+Album Title   | Bible Text **(see Note below)**
 Artist Name   | Minister (FirstName LastName)
 Comment       | Event
 
-The suggested Bible Book Abbreviations are located <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>
+**Note** To ensure consistency with sorting and searching, please use the correct Bible Book abbreviations instead of the complete Book name.  The Bible Book Abbreviations are located <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>
 
 Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
 
