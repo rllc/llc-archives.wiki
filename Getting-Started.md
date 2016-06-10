@@ -52,7 +52,6 @@ In Rockford's case the amazon S3 synchronize will start with the 'Sermons' folde
 
 Only the current year and two years prior should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2013 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
-
 # MP3 Metadata Scanning
 
 The archived sermons project relies entirely on files being in MP3 format, and metadata being in a certain format.
@@ -128,7 +127,6 @@ use the `aws` client to synch a local directory full of files to your remote buc
 ```bash
 aws s3 sync "C:/Sermons/" s3://congregation_name-archives/ --exclude "*" --include "*.mp3"
 ```
-
 The figure below shows an example, this will sync all the MP3 files in the 'TEST' folder and it's sub-folder to Amazon S3 storage.
 ![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
 
@@ -145,6 +143,17 @@ Save the file to your desktop or elsewhere and create a desktop shortcut:
 Thereafter each time you have sermon files to upload to the server, just run the Sync batch file.
 
 See the [amazon documentation](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html) for further instructions
+
+To get a list of all the files on the server:
+### Example sync command
+```bash
+aws s3 ls s3://congregation_name-archives/ --recursive
+
+aws s3 ls s3://glendale-archives --recursive
+2016-06-04 23:22:03   22011968 2016/20160522_PHuhta.mp3
+2016-06-05 12:58:00   15233191 2016/20160605_KWuollet.mp3
+
+```
 
 # Linking to the archived sermons webpage
 
