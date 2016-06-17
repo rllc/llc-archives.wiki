@@ -103,6 +103,15 @@ Enter the following information on the Details tab of the MP3 properties:
 * **Album Title**  is **Album**
 * **Artist Name** is **Contributing Artist**
 
+# Edit MP3 Metadata In Audicity
+
+
+An alternate to this is to download and install the Audacity applications located <a href="http://www.audacityteam.org/" target="_blank">here.</a>  Audacity can also be used to edit the sermons.  The figure below shows an example of setting the MP3 metadata properly for a sermon.
+
+![Using Audacity.](https://github.com/rllc/llc-archives/blob/master/help/4e.png)
+
+# Edit MP3 Metadata In mp3tag
+
 An alternate to this is to download and install the MP3 tag windows applications located <a href="http://www.mp3tag.de/en/" target="_blank">here.</a>
 
 Here are the steps to use this tool.
