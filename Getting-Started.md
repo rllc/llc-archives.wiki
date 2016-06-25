@@ -21,7 +21,7 @@ and execute the following commands in the Command Prompt window:
 aws configure
 ```
 
-Open the encrypted zip file with the password provied. 
+Open the encrypted zip file with the password provided. 
 Enter your access key ID and secret access key you received via the previous instructions into the command window. **Copy and paste the keys rather than typing them in.**
 
 ```bash
@@ -50,7 +50,7 @@ Rockford has the following directory structure:
     |----2014
            |---- 20140103_FLast.mp3
 ```
-In Rockford's case the amazon S3 synchronize will start with the 'Sermons' folder, it will examine the 'Sermon' folder and all it's sub-folders and synchronize all MPS3 files with the Amazon S3 storage for Rockford.
+In Rockford's case the Amazon S3 synchronize will start with the 'Sermons' folder, it will examine the 'Sermons' folder and all it's sub-folders and synchronize all MP3 files with the Amazon S3 storage for Rockford.
 
 Only the current year and two years prior should be archived.  In this example; in the year 2016 a new folder named 2016 would be created and the 2013 folder would be moved to an 'archived' folder, again you can feel free to use any directory structure you want.  A separate Amazon S3 bucket and synchronization command will be used to archive prior years.
 
@@ -63,10 +63,12 @@ mp3 tag field | parsed as
 --------------|----------------
 Track Title   | date + time
 Album Title   | Bible Text **(see Note below)**
-Artist Name   | Minister (FirstName LastName)
+Artist Name   | Minister (FirstName LastName)  **(see Note below)**
 Comment       | Event
 
-**Note** To ensure consistency with sorting and searching, please use the correct Bible Book abbreviations instead of the complete Book name.  The Bible Book Abbreviations are located <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>
+**Note** To ensure consistency with sorting and searching, please use the correct Bible Book abbreviations instead of the complete Book name.  The Bible Book Abbreviations are located <a href="https://github.com/rllc/llc-archives/blob/master/help/BibleBookAbbreviations.pdf" target="_blank">here</a>.
+
+**Note** To ensure consistency with sorting and searching, please use the correct ministers name.  The current list of Northern American ministers can be found on the LLC website <a href="http://www.llchurch.org/userfiles/files/MinistersNames.pdf" target="_blank">here</a>.
 
 Until https://github.com/rllc/llc-archives/issues/3 has been implemented, this format must be followed or metadata about your sermons will not be displayed on the webpage.
 
