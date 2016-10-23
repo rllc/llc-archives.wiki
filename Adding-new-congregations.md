@@ -58,3 +58,13 @@ generateBucket "$name"-archives-old
 generateUser "$name-read-write" "s3ReadWritePolicy" "$readWritePolicy"
 generateUser "$name-read-only" "s3ReadOnlyPolicy" "$readOnlyPolicy"
 ```
+
+# Linking bucket events to lambda functions
+* Login to AWS console 
+* edit the `s3-event-handler` lambda function
+* add triggers `add` and `delete` to the newly created bucket
+
+# Create database configuration for new congregation
+* add a new congregation in the firebase `congregations` table
+
+# Configure admin users for congregation
