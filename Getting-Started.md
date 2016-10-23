@@ -138,7 +138,7 @@ use the `aws` client to synch a local directory full of files to your remote buc
 
 ### Example sync command
 ```bash
-aws s3 sync "C:/Sermons/" s3://congregation_name-archives/ --exclude "*" --include "*.mp3"
+aws s3 sync "C:/Sermons/" s3://rockford-archives/ --exclude "*" --include "*.mp3"
 ```
 The figure below shows an example, this will sync all the MP3 files in the 'TEST' folder and it's sub-folder to Amazon S3 storage.
 ![Example AWS Sync Command.](https://github.com/rllc/llc-archives/blob/master/help/5.png)
